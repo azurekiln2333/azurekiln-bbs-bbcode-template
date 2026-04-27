@@ -1,0 +1,61 @@
+(0425更新) 华为Mate20Pro(LYA-AL00) HarmonyOS 4.0.0.121(C00E120R1P4) OTA完整包下载
+
+[align=center][img=189,240]https://azurekiln.cn/assets/icons/huawei/mate20_listimg.png[/img][/align]
+[color=#000000][size=3][font=宋体]
+[b]固件适用设备型号：[/b]HUAWEI 华为 Mate 20 Pro
+[b]固件适用设备代号：[/b]LYA-AL00
+[b]固件版本：[/b]HarmonyOS_4.0.0.121(C00E120R1P4)
+[b]固件类型：[/b]OTA完整包
+[b]固件总大小：[/b]5.57 GB (5,983,794,687 字节)
+[b]固件整理人：[/b]@azurekiln
+[b]固件整理时间：[/b]2025/08/22
+[b]帖子更新时间：[/b]2026/04/25
+[b]联系邮箱：[/b][url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 
+
+[b]固件文件包名称：[/b]Firmware_Huawei_LYA-AL10_HarmonyOS_4.0.0.121(C00E120R1P4)_full_azurekiln.zip
+
+[b]固件文件包校验值：[/b]
+[code]文件名称：Firmware_Huawei_LYA-AL10_HarmonyOS_4.0.0.121(C00E120R1P4)_full_azurekiln.zip
+文件大小：5.57 GB (5984601380 字节)
+修改时间：2024年07月15日，22:22:56
+MD5     ：6ECAFC3E5384BB168B3C3B7984218614
+SHA1    ：91E90956A11487E4473EA6CDB8F90DE67954183A
+CRC32   ：12522EF7[/code]
+[b]固件文件列表及文件校验值：[/b]
+[code]文件名称：\LYA-AL10-CUST 104.0.0.120(C00)\full\update_full_cust_LYA-AL10_all_cn.zip
+文件大小：353 KB (361995 字节)
+修改时间：2024年04月04日，12:48:12
+MD5     ：B9D587D6AAA1846DDB4FF95116383B14
+SHA1    ：B715AFEA5A57B9661BBCFCAAA15AB99BF3D1BF5E
+CRC32   ：F6EA7D97
+
+文件名称：\LYA-AL10-PRELOAD 104.0.0.4(C00R1)\full\update_full_preload_LYA-AL10_all_cn_R1.zip
+文件大小：885 MB (928725482 字节)
+修改时间：2024年04月04日，12:49:51
+MD5     ：AE9A75D894771BF0BC5612B556D008BB
+SHA1    ：8FCA94A3E002A8FB36070F3F0FF9CBF4FBE25D92
+CRC32   ：2AB036B5
+
+文件名称：\LYA-LGRP1-CHN 104.0.0.121\full\update_full_base.zip
+文件大小：4.70 GB (5054707210 字节)
+修改时间：2024年04月04日，12:56:28
+MD5     ：15B2F9F8C5D8DB3B45971773F9691EB8
+SHA1    ：61E69F645EBB10FD964D5F13F416A68825B8F34F
+CRC32   ：4FF37B29[/code]
+
+[quote]回复本帖即可获取下载链接哦！[/quote]
+[hide]
+[b]固件来源：[/b][url=dbankcdn]update.dbankcdn.com[/url]
+[b]固件下载地址：[/b][list]
+[*][b]123云盘（推荐）：[/b][url=lyaal004001211231][主链][/url] | [url=lyaal00400121123][备用1][/url] | [url=lyaal004001211232][备用2][/url] | [url=lyaal004001211233][备用3][/url] | [url=lyaal004001211234][备用4][/url] | [url=lyaal004001211235][备用5][/url]
+[*][b]光鸭网盘：[/b][url=lyaal00400121gy][主链][/url]
+[*][b]百度网盘：[/b][url=lyaal00400121bd][主链][/url]
+[*][b]夸克网盘：[/b][url=lyaal00400121quark][主链][/url]
+[*][b]迅雷云盘：[/b][url=lyaal00400121xl][主链][/url]
+[*][b]天翼云盘：[/b][url=lyaal00400121189][主链][/url]（访问码：nzl6）
+[*][b]OneDrive：[/b][url=lyaal00400121od1][126cfz][/url] | [url=lyaal00400121odbj][biji][/url] | [url=lyaal00400121odlw][lgwu][/url]
+
+遇到下载链接失效？将帖子链接发送到联系邮箱 [url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 并说明哪条下载链接失效。
+文件下载好了，如何获取文件校验值？[url=hashchecktool]传送门[/url]
+[/list][/hide]
+[/font][/size][/color]

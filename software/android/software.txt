@@ -1,0 +1,45 @@
+(0425更新) Google Gboard 输入法 9.4.11.312687073-lite 32位版本下载
+
+[align=center][attachimg]23[/attachimg][/align]
+[color=#000000][size=3][font=宋体]
+
+[b]软件作者：[/b]谷歌/Google
+[b]软件名称：[/b]Gboard
+[b]软件版本：[/b]9.4.11.312687073-lite_release-armeabi-v7a
+[b]软件版本号：[/b]26941169
+[b]软件包名：[/b]com.google.android.inputmethod.latin
+[b]软件总大小：[/b]27.7 MB (29,076,548 字节)
+[b]软件适用系统：[/b]Android 8.1+
+[b]软件适用平台：[/b]armeabi-v7a
+[b]软件整理人：[/b]azurekiln
+[b]软件整理日期：[/b]2025/08/26
+[b]帖子更新时间：[/b]2026/04/25
+[b]联系邮箱：[/b][url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 
+
+[b]软件包文件名称：[/b]Gboard_9.4.11.312687073-lite_release-armeabi-v7a.apk
+[b]软件包文件校验值：[/b][code]文件名称：Gboard_9.4.11.312687073-lite_release-armeabi-v7a.apk
+文件大小：27.7 MB (29076548 字节)
+修改时间：2023年03月26日，21:28:37
+MD5     ：10B40BEE272A5962F8265ADFDB194424
+SHA1    ：7823A550BBCBC6123204975ECBE89650F1699518
+CRC32   ：E5E12CC8[/code]
+
+[quote]回复本帖即可获取下载链接哦！[/quote]
+[hide]
+[b]软件下载地址：[/b]
+[list]
+[*][b]蓝奏云（推荐）：[/b][url=gboard26941169lzx][主链][/url]
+[*][b]123云盘（推荐）：[/b][url=gboard269411691231][主链][/url] | [url=gboard269411691230][备用1][/url] | [url=gboard269411691232][备用2][/url] | [url=gboard269411691233][备用3][/url] | [url=gboard269411691234][备用4][/url] | [url=gboard269411691235][备用5][/url]
+[*][b]联通网盘：[/b][url=gboard26941169wo][主链][/url]
+[*][b]光鸭网盘：[/b][url=gboard26941169gy][主链][/url]
+[*][b]百度网盘：[/b][url=gboard26941169bd][主链][/url]
+[*][b]夸克网盘：[/b][url=gboard26941169quark][主链][/url]
+[*][b]迅雷云盘：[/b][url=gboard26941169xl][主链][/url]
+[*][b]天翼云盘：[/b][url=gboard26941169189][主链][/url]（访问码：8szy）
+[*][b]OneDrive：[/b][url=gboard26941169od1][126cfz][/url] | [url=gboard26941169odbj][biji][/url] | [url=gboard26941169odlw][lgwu][/url]
+
+
+遇到下载链接失效？将帖子链接发送到联系邮箱 [url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 并说明哪条下载链接失效。
+文件下载好了，如何获取文件校验值？[url=hashchecktool]传送门[/url]
+[/list][/hide]
+[/font][/size][/color]

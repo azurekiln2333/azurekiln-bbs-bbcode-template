@@ -1,0 +1,61 @@
+(0424更新) 华为Mate10(ALP-AL00) EMUI 8.0.0.153(C00E181R2P4) 卡刷包下载
+
+[align=center][img=189,240]https://azurekiln.cn/assets/icons/huawei/mate10-plist-image.png[/img][/align]
+[color=#000000][size=3][font=宋体]
+[b]固件适用设备型号：[/b]HUAWEI 华为 Mate 10
+[b]固件适用设备代号：[/b]ALP-AL00B
+[b]固件版本：[/b]EmotionUI_8.0.0.153(C00E181R2P4)
+[b]固件类型：[/b]三键强刷完整卡刷包
+[b]固件总大小：[/b]4.63 GB (4,976,087,711 字节)
+[b]固件整理人：[/b]@azurekiln
+[b]固件整理时间：[/b]2025/08/22
+[b]帖子更新时间：[/b]2026/04/24
+[b]联系邮箱：[/b][url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 
+
+[b]固件文件包名称：[/b]Firmware_Huawei_Mate_10_ALP-AL00B_8.0.0.153_C00_Android8.0.0_EMUI8.0.0_05014MAE_Dload.zip
+
+[b]固件文件包校验值：[/b]
+[code]文件名称：Firmware_Huawei_Mate_10_ALP-AL00B_8.0.0.153_C00_Android8.0.0_EMUI8.0.0_05014MAE_Dload.zip
+文件大小：4.63 GB (4976087711 字节)
+修改时间：2025年08月04日，21:13:47
+MD5     ：125C340155817C950573A973034A9BE7
+SHA1    ：0AF23F3AAC3B90E6FB44766437322A148F99EA57
+CRC32   ：940F7C7F[/code]
+[b]固件文件列表及文件校验值：[/b]
+[code]文件名称：\Firmware\dload\ALP-AL00_all_cn\update_sd_ALP-AL00_all_cn.zip
+文件大小：1.68 GB (1812990897 字节)
+修改时间：2018年08月20日，18:18:22
+MD5     ：2C3F579BD7DC4259D0F6797EB90C296B
+SHA1    ：CF5E5621C0DA4810F50649F5A20EF84B60660EF5
+CRC32   ：FEBC4A47
+
+文件名称：\Firmware\dload\ALP-TL00_cmcc_cn\update_sd_ALP-TL00_cmcc_cn.zip
+文件大小：1.02 GB (1097057170 字节)
+修改时间：2018年08月20日，18:20:36
+MD5     ：FC913C175D87F7C667EC755E05E20B7C
+SHA1    ：B5BA470C944CF140C8AD3D8C07CA1998C247CB55
+CRC32   ：D9A0BE3F
+
+文件名称：\Firmware\dload\update_sd.zip
+文件大小：1.92 GB (2066034665 字节)
+修改时间：2018年08月20日，18:15:10
+MD5     ：A339C791FCDACABB1F0A84F914A4516F
+SHA1    ：F61DE78AFFB733A184B293A407993B16A704A206
+CRC32   ：E3A29FD[/code]
+
+[quote]回复本帖即可获取下载链接哦！[/quote]
+[hide][b]固件下载地址：[/b]
+[list]
+[*][b]123云盘（推荐）：[/b][url=alpal00b8001531231][主链][/url] | [url=alpal00b800153123][备用1][/url] | [url=alpal00b8001531232][备用2][/url] | [url=alpal00b8001531233][备用3][/url] | [url=alpal00b8001531234][备用4][/url] | [url=alpal00b8001531235][备用5][/url]
+[*][b]光鸭网盘：[/b][url=alpal00b800153gy][主链][/url]
+[*][b]百度网盘：[/b][url=alpal00b800153bd][主链][/url]
+[*][b]夸克网盘：[/b][url=alpal00b800153quark][主链][/url]
+[*][b]迅雷云盘：[/b][url=alpal00b800153xl][主链][/url]
+[*][b]天翼云盘：[/b][url=alpal00b800153189][主链][/url]（访问码：snn3）
+[*][b]OneDrive：[/b][url=alpal00b800153od1][126cfz][/url] | [url=alpal00b800153odbj][biji][/url] | [url=alpal00b800153odlw][lgwu][/url]
+
+
+遇到下载链接失效？将帖子链接发送到联系邮箱 [url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 并说明哪条下载链接失效。
+文件下载好了，如何获取文件校验值？[url=hashchecktool]传送门[/url]
+[/list][/hide]
+[/font][/size][/color]

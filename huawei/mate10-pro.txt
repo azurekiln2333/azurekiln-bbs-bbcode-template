@@ -1,0 +1,112 @@
+(0424更新) 华为Mate10Pro(BLA-AL00B) EMUI 8.1.0.326(C786) 卡刷包下载
+
+[align=center][img=189,240]https://azurekiln.cn/assets/icons/huawei/mate10-pro-plist-image.png[/img][/align]
+[color=#000000][size=3][font=宋体]
+[b]固件适用设备型号：[/b]HUAWEI 华为 Mate 10 Pro
+[b]固件适用设备代号：[/b]BLA-AL00B
+[b]固件版本：[/b]EmotionUI_8.1.0.326(C786)
+[b]固件类型：[/b]三键强刷完整卡刷包
+[b]固件总大小：[/b]6.87 GB (7,380,033,067 字节)
+[b]固件整理人：[/b]@azurekiln
+[b]固件整理时间：[/b]2026/04/15
+[b]帖子更新时间：[/b]2026/04/24
+[b]联系邮箱：[/b][url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 
+
+[b]固件文件包名称：[/b]Firmware_Huawei_Mate_10_Pro_BLA-AL00B_8.1.0.326(C786)_8.1.0_r1_EMUI8.1_05015GEF.zip
+
+[b]固件文件包校验值：[/b]
+[code]文件名称：Firmware_Huawei_Mate_10_Pro_BLA-AL00B_8.1.0.326(C786)_8.1.0_r1_EMUI8.1_05015GEF.zip
+文件大小：6.87 GB (7380033067 字节)
+修改时间：2026年04月15日，10:30:34
+MD5     ：29BC27F616524CEC431FAE05AA3469AB
+SHA1    ：ECB45DAB275102DF37C0F3ED54661F81F41C8329
+CRC32   ：872F7BD7[/code]
+[b]固件文件列表及文件校验值：[/b]
+[code]文件名称：\ReleaseDoc\BLA-AL00 8.1.0.326(C00)_ReleaseNotes.txt
+文件大小：742 字节 (742 字节)
+修改时间：2018年08月28日，17:36:10
+MD5     ：79DC2898D8B5A13E806729B3FD2BF7DA
+SHA1    ：6CDFB31FAB977965D4E1AAB5E4D4AB5FF59FD8E7
+CRC32   ：D6396650
+
+文件名称：\ReleaseDoc\BLA-AL00 8.1.0.326(C786)_升级指导书.docx
+文件大小：524 KB (536962 字节)
+修改时间：2018年08月28日，17:36:08
+MD5     ：2B7802D67788EFAB130CBCD0EA6EA92C
+SHA1    ：FF2F8E3251D38234C0C0BBAA079492A92D502F8A
+CRC32   ：D65E4267
+
+文件名称：\ReleaseDoc\BLA-AL00 8.1.0.326(C786)_升级指导书_产线.docx
+文件大小：522 KB (535225 字节)
+修改时间：2018年08月28日，17:36:10
+MD5     ：C4CE2C86ABEC5C6354DF14845E0D4B3F
+SHA1    ：B745E4915797405FF78DCD0F14AC90FF4B835555
+CRC32   ：A9BA24B1
+
+文件名称：\ReleaseDoc\BLA-AL00 8.1.0.326(C786)_版本描述文件和版本配套表.docx
+文件大小：652 KB (668377 字节)
+修改时间：2018年08月28日，17:36:08
+MD5     ：DA23B2C2E350C92F5306E7CA74E8327D
+SHA1    ：AE69051A2AE55E279DAAD375C60B6CB423427972
+CRC32   ：ED3D4C8
+
+文件名称：\ReleaseDoc\BLA-AL00 8.1.0.326_Software Release Notes_2018#7_.docx
+文件大小：195 KB (199857 字节)
+修改时间：2018年08月28日，17:36:10
+MD5     ：D08ED167F581E965BFFA50E010B2752F
+SHA1    ：ADCF6624994EB543BA5EB9534904371E9B97262E
+CRC32   ：A01DDC71
+
+文件名称：\ReleaseDoc\BLA-AL00B 8.1.0.326(C786) Virus Scan Report.doc
+文件大小：121 KB (123950 字节)
+修改时间：2018年08月28日，17:36:14
+MD5     ：C1001698A1B5B855848B04B17F29C594
+SHA1    ：ADDB755A3C8B1190453DCFC9F0C619538693AD56
+CRC32   ：AE9428EE
+
+文件名称：\ReleaseDoc\Blanc MMI.xlsx
+文件大小：77.5 KB (79360 字节)
+修改时间：2018年08月28日，17:36:12
+MD5     ：BF1BCF23E7E41C5D2005FBAA2985BE14
+SHA1    ：085BC357715078465C379A6D154E4F5A6B885597
+CRC32   ：5A473256
+
+文件名称：\ReleaseDoc\HwMMITest.xlsx
+文件大小：100 KB (102876 字节)
+修改时间：2018年08月28日，17:36:12
+MD5     ：E7165965523F6B500597F6A6F53D44C8
+SHA1    ：33D5D514CAF89A68BC86D14E4F1331A9A218777C
+CRC32   ：7BC04577
+
+文件名称：\ReleaseDoc\Open Source Software Notice_BLA.pdf
+文件大小：874 KB (895928 字节)
+修改时间：2018年08月28日，17:36:12
+MD5     ：5259AEEFB3ADAB3BB8B9CFDFA9B6E3D4
+SHA1    ：44C69642A134148C20161FFAB311C6F8F820A741
+CRC32   ：16EB6058
+
+文件名称：\Software\dload\BLA-AL00_all_cn\update_sd_BLA-AL00_all_cn.zip
+文件大小：1.70 GB (1831113552 字节)
+修改时间：2018年08月28日，17:30:04
+MD5     ：087EFA056B02068708D066CC7AEE7874
+SHA1    ：538D8172F3B01F18E31B62DE1C97F7E5FE6A4222
+CRC32   ：1B92CE6F[/code]
+
+[quote]回复本帖即可获取下载链接哦！[/quote]
+[hide]
+[b]固件来源：[/b][url=vnrom]vnROM.net[/url]|[url=addrom]addrom.com[/url]
+[b]固件下载地址：[/b]
+[list]
+[*][b]123云盘（推荐）：[/b][url=blaal00b8103261236][主链][/url] | [url=blaal00b8103261232][备用1][/url] | [url=blaal00b8103261233][备用2][/url] | [url=blaal00b8103261234][备用3][/url] | [url=blaal00b8103261235][备用4][/url] | [url=blaal00b8103261231][备用5][/url]
+[*][b]光鸭网盘：[/b][url=blaal00b810326gy][主链][/url]
+[*][b]百度网盘：[/b][url=blaal00b810326bd][主链][/url]
+[*][b]夸克网盘：[/b][url=blaal00b810326quark][主链][/url]
+[*][b]迅雷云盘：[/b][url=blaal00b810326xl][主链][/url]
+[*][b]天翼云盘：[/b][url=blaal00b810326189][主链][/url]（访问码：3zgw）
+[*][b]OneDrive：[/b][url=blaal00b810326od0][126cfz][/url] | [url=blaal00b810326od1][biji][/url] | [url=blaal00b810326odlw][lgwu][/url]
+
+
+遇到下载链接失效？将帖子链接发送到联系邮箱 [url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 并说明哪条下载链接失效。
+文件下载好了，如何获取文件校验值？[url=hashchecktool]传送门[/url]
+[/list][/hide]
+[/font][/size][/color]

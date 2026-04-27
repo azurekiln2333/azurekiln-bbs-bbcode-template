@@ -1,0 +1,61 @@
+(0425更新) 华为Mate20(HMA-AL00) HarmonyOS 3.0.0.168(C00E166R2P5) OTA完整包下载
+
+[align=center][img=189,240]https://azurekiln.cn/assets/icons/huawei/mate20_listimg.png[/img][/align]
+[color=#000000][size=3][font=宋体]
+[b]固件适用设备型号：[/b]HUAWEI 华为 Mate 20
+[b]固件适用设备代号：[/b]HMA-AL00
+[b]固件版本：[/b]HarmonyOS_3.0.0.168(C00E166R2P5)
+[b]固件类型：[/b]OTA完整包
+[b]固件总大小：[/b]5.21 GB (5,598,373,330 字节)
+[b]固件整理人：[/b]@azurekiln
+[b]固件整理时间：[/b]2025/08/22
+[b]帖子更新时间：[/b]2026/04/25
+[b]联系邮箱：[/b][url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 
+
+[b]固件文件包名称：[/b]Firmware_Huawei_HMA-AL00_HarmonyOS_3.0.0.168(C00E166R2P5)_full_azurekiln.zip
+
+[b]固件文件包校验值：[/b]
+[code]文件名称：Firmware_Huawei_HMA-AL00_HarmonyOS_3.0.0.168(C00E166R2P5)_full_azurekiln.zip
+文件大小：5.21 GB (5599124097 字节)
+修改时间：2024年07月15日，21:17:04
+MD5     ：446DFFF80154E96A542A8B163D34386F
+SHA1    ：9193038262020ADC96D80995F939E22EBAB65F6F
+CRC32   ：EA810879[/code]
+[b]固件文件列表及文件校验值：[/b]
+[code]文件名称：\HMA-AL00-PRELOAD 103.0.0.5(C00R2)\full\update_full_preload_HMA-AL00_all_cn_R2.zip
+文件大小：858 MB (900548747 字节)
+修改时间：2024年06月01日，22:27:02
+MD5     ：75D17775F29DACBF9FD32D69A038B7DB
+SHA1    ：63818856575EFE9427C536425EB8C8E4049BBF79
+CRC32   ：E14F8400
+
+文件名称：\HMA-LGRP1-CHN 103.0.0.168\full\update_full_base.zip
+文件大小：4.37 GB (4697461922 字节)
+修改时间：2024年06月01日，22:34:43
+MD5     ：FD74B01F6551A2BD7CE042A37CE9CB86
+SHA1    ：50EE1DA9CC371B32195183ABC17543CE583A3D59
+CRC32   ：6D8CBDC8
+
+文件名称：\HMA-AL00-CUST 103.0.0.166(C00)\full\update_full_cust_HMA-AL00_all_cn.zip
+文件大小：354 KB (362661 字节)
+修改时间：2024年06月01日，22:25:07
+MD5     ：BBC7F4671925B5B755895FDF4576873E
+SHA1    ：470BE7428DF5477B3F6325EAA73B5BAEE0CC43DD
+CRC32   ：752D81C8[/code]
+
+[quote]回复本帖即可获取下载链接哦！[/quote]
+[hide]
+[b]固件来源：[/b][url=dbankcdn]update.dbankcdn.com[/url]
+[b]固件下载地址：[/b][list]
+[*][b]123云盘（推荐）：[/b][url=hmaal003001681231][主链][/url] | [url=hmaal00300168123][备用1][/url] | [url=hmaal003001681232][备用2][/url] | [url=hmaal003001681233][备用3][/url] | [url=hmaal003001681234][备用4][/url] | [url=hmaal003001681235][备用5][/url]
+[*][b]光鸭网盘：[/b][url=hmaal00300168gy][主链][/url]
+[*][b]百度网盘：[/b][url=hmaal00300168bd][主链][/url]
+[*][b]夸克网盘：[/b][url=hmaal00300168quark][主链][/url]
+[*][b]迅雷云盘：[/b][url=hmaal00300168xl][主链][/url]
+[*][b]天翼云盘：[/b][url=hmaal00300168189][主链][/url]（访问码：5bzb）
+[*][b]OneDrive：[/b][url=hmaal00300168od1][126cfz][/url] | [url=hmaal00300168odbj][biji][/url] | [url=hmaal00300168odlw][lgwu][/url]
+
+遇到下载链接失效？将帖子链接发送到联系邮箱 [url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 并说明哪条下载链接失效。
+文件下载好了，如何获取文件校验值？[url=hashchecktool]传送门[/url]
+[/list][/hide]
+[/font][/size][/color]

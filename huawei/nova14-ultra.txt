@@ -1,0 +1,98 @@
+(0425更新) 华为Nova14Ultra(MRT-AL10) HarmonyOS 6.0.0.112 SP12 OTA增量包
+
+[align=center][img=189,240]https://azurekiln.cn/assets/icons/huawei/nova14ultra-gold.png[/img][/align]
+[color=#000000][size=3][font=宋体]
+[b]固件适用设备型号：[/b]HUAWEI 华为 Nova 14 Ultra
+[b]固件适用设备代号：[/b]MRT-AL10
+[b]固件版本：[/b]HarmonyOS_6.0.0.112 SP12(SP12C00E112R7P5)
+[b]固件类型：[/b]OTA增量包
+[b]固件总大小：[/b]1.58 GB (1,696,774,053 字节)
+[b]固件整理人：[/b]@azurekiln
+[b]固件整理时间：[/b]2025/11/21
+[b]帖子更新时间：[/b]2026/04/25
+[b]联系邮箱：[/b][url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 
+
+
+[b]固件文件包名称：[/b]Firmware_Huawei_MRT-AL10_HarmonyOS_6.0.0.112_SP12_ota_azurekiln.zip
+
+[b]固件文件包校验值：[/b]
+[code]文件名称：Firmware_Huawei_MRT-AL10_HarmonyOS_6.0.0.112_SP12_ota_azurekiln.zip
+文件大小：1.58 GB (1696774053 字节)
+修改时间：2025年11月21日，09:15:01
+MD5     ：4D3C365BBCC47B96685F057C664E87D8
+SHA1    ：EB1CE91F0428C0187FB34BA5330F89E5F68F6F57
+CRC32   ：652355B5[/code]
+[b]固件文件列表及文件校验值：[/b]
+[code]文件名称：\update_base.zip
+文件大小：1.57 GB (1696531605 字节)
+修改时间：2025年11月21日，09:14:05
+MD5     ：BABEC8216C28B3DE4529CA570EE99129
+SHA1    ：E2F7073ACAF7C3C19C72CB3B031ED0026B9FE130
+CRC32   ：3D068704
+
+文件名称：\update_cust_MRT-AL10_all_cn.zip
+文件大小：8.92 KB (9138 字节)
+修改时间：2025年11月21日，09:13:32
+MD5     ：B995099B69987F1A7117171E0ACA2411
+SHA1    ：A7138C5962AE4E6A9F005CDF3EBEC2130037E9A2
+CRC32   ：7F55789F[/code]
+
+[b]固件更新日志：[/b]
+[quote]HarmonyOS 6.0.0.112 SP12 | 1.70 GB
+新版本功能
+亲爱的用户，本次更新新增应用中心功能，所有应用将收纳其中；云图库支持批量下载原片；同时，录音机新增实时转写和智能摘要功能，推荐您更新体验。
+
+桌面
+新增应用中心，开启后在桌面上滑可进入，在应用中心内可搜索或按首字母查找所有应用（打开路径：设置 > 桌面和个性化 > 桌面设置＞应用中心）
+
+录音机
+1. 新增实时转写功能，支持将录音同步转写文本，自动区分多发言人身份
+2. 新增智能摘要功能，录音结束后将基于转写文本生成摘要，提炼关键信息和待办事项
+
+图库
+1. 云图库新增批量下载原片功能，万张云图可快速批量下载，原画质零压缩 （选择多张图片或视频 > 更多 > 下载，可通过相册 > 四点图标 ＞下载列表查看下载进度）
+2. 新增动态图片拼接为视频功能，无需复杂剪辑，多张动态照片可一键拼接成视频，将多个片段串联成生动故事 （图库相册页 > 拍摄模式 > 动态照片相册 > 选中多个动态照片 > 更多 > 拼接为视频）
+
+系统
+1. 优化系统性能，让您的手机运行更流畅
+2. 优化整机系统稳定性
+
+信息
+短信支持在通知中心结构化显示，帮您快速了解关键信息
+
+健康使用设备
+远程守护新增守护围栏功能，圈定区域后，家人进出该区域时会提醒您关注家人动态
+
+备忘录
+支持将备忘录中的待办同步至日历月视图显示，每日待办事务一目了然
+
+日历
+日程提醒支持自定义提醒时间，灵活设置日程提醒，时间管理更随心（创建日程 > 提醒 > 自定义）
+
+更新注意事项：
+1. 本次更新不会删除您的用户数据，但仍建议您在更新前做好数据备份。
+2. 更新完成后，为提升使用体验，系统会在后台进行一系列优化动作，优化过程中，设备可能出现发热、耗电量增加等情况，此为正常现象。设备正常使用2到3天后可自行恢复，请您放心使用。
+3. 为了方便问题的快速定位，如您在使用过程中遇到问题，请使用设备桌面“反馈助手”App进行反馈。其他问题请访问“我的华为”应用或拨打华为消费者服务热线950800寻求更多支持。
+4. 软件更新包在更新后会自动删除，不占用存储空间。
+5. 更多精彩功能介绍，请访问“玩机技巧”应用。[/quote]
+[attachimg]29[/attachimg]
+
+
+[quote]本帖仅存档，回复本帖即可获取下载链接哦！[/quote]
+[hide]
+[b]固件来源：[/b][url=dbankcdn]update.dbankcdn.com[/url]
+[b]固件下载地址：[/b][list]
+[*][b]华为镜像云：[/b][url=mrtal10600112sp12r7p5update_base_zip][update_base.zip][/url] | [url=mrtal10600112sp12r7p5update_cust_MRT-AL10_all_cn_zip][update_cust_MRT-AL10_all_cn.zip][/url]
+[*][b]123云盘（推荐）：[/b][url=mrtal10600112sp12ota1231][主链][/url] | [url=mrtal10600112sp12ota1232][备用1][/url] | [url=mrtal10600112sp12ota1233][备用2][/url] | [url=mrtal10600112sp12ota1234][备用3][/url] | [url=mrtal10600112sp12ota1235][备用4][/url] | [url=mrtal10600112sp12ota1236][备用5][/url]
+[*][b]联通网盘：[/b][url=mrtal10600112sp12otawo][主链][/url]
+[*][b]光鸭网盘：[/b][url=mrtal10600112sp12otagy][主链][/url]
+[*][b]百度网盘：[/b][url=mrtal10600112sp12otabd][主链][/url]
+[*][b]夸克网盘：[/b][url=mrtal10600112sp12otaquark1][主链][/url]
+[*][b]迅雷云盘：[/b][url=mrtal10600112sp12otaxl][主链][/url]
+[*][b]天翼云盘：[/b][url=mrtal10600112sp12ota189][主链][/url]（访问码：3vws）
+[*][b]OneDrive：[/b][url=mrtal10600112sp12otaod1][126cfz][/url] | [url=mrtal10600112sp12otaodbj][biji][/url] | [url=mrtal10600112sp12otaodlw][lgwu][/url]
+
+遇到下载链接失效？将帖子链接发送到联系邮箱 [url=mailto:azurekiln@foxmail.com]azurekiln@foxmail.com[/url] 并说明哪条下载链接失效。
+文件下载好了，如何获取文件校验值？[url=hashchecktool]传送门[/url]
+[/list][/hide]
+[/font][/size][/color]
